@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h2>Sales Data</h2><ul>{% for item in sales_data %}<li>{{ item.region }} - ${{ item.revenue }} <a href="{% url 'data-update' item.pk %}">[Edit]</a> <a href="{% url 'data-delete' item.pk %}">[Delete]</a></li>{% empty %}<li>No data.</li>{% endfor %}</ul>{% endblock %}
